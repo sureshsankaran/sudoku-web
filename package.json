@@ -1,0 +1,12 @@
+{
+  "name": "sudoku-web",
+  "version": "1.0.0",
+  "scripts": {
+    "serve": "bunx serve -l 3333 .",
+    "test": "bunx playwright test",
+    "test:headed": "bunx playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
